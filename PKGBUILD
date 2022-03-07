@@ -1,7 +1,7 @@
 # Maintainer: Mark Wagie <mark at manjaro dot org>
 
 pkgname=gnome-text-editor
-pkgver=42.beta1
+pkgver=42.rc1
 pkgrel=1
 pkgdesc="Simple text editor that focuses on session management"
 arch=('x86_64')
@@ -10,7 +10,7 @@ license=('GPL3')
 depends=('enchant' 'gtksourceview5' 'libadwaita')
 makedepends=('git' 'itstool' 'meson')
 checkdepends=('appstream-glib')
-_commit=07b593e235a595e87be66770a9d7df470314a8e2
+_commit=61f0bbbae758aed686adf972d5a7d2b12fa4372b
 source=("git+https://gitlab.gnome.org/GNOME/gnome-text-editor.git#commit=$_commit")
 sha256sums=('SKIP')
 
