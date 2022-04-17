@@ -2,7 +2,7 @@
 
 pkgname=gnome-text-editor
 pkgver=42.0
-pkgrel=0
+pkgrel=0.2
 pkgdesc="Simple text editor that focuses on session management"
 arch=('x86_64')
 url='https://gitlab.gnome.org/GNOME/gnome-text-editor'
